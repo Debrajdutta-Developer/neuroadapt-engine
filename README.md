@@ -1,5 +1,12 @@
 # NeuroAdapt Engine
 
+NeuroAdapt Engine is an experimental pure-Python learning and numerical-computing project. It contains custom matrix operations, policy-learning experiments, replay-buffer structures, and a command-line simulation interface.
+
+## Scope and limitations
+
+This project is an educational prototype, not a validated deep-learning or robotics framework. Training stability, algorithmic correctness, numerical accuracy, checkpoint compatibility, and safety behavior require independent benchmarks and task-specific evaluation. A reward-value guardrail does not make a learned policy safe for real-world control.
+
+
 ## Overview
 NeuroAdapt Engine is a deterministic, zero-dependency reinforcement learning and neural-policy runtime built entirely in pure Python 3.12. Designed for AI systems engineers and local robotics researchers working on resource-constrained embedded devices, the engine eliminates heavy external C++ bindings (such as PyTorch or TensorFlow) and floating-point non-determinism. It provides robust tabular Q-learning solvers, custom pure-Python linear algebra matrix engines, deep Q-networks (DQN) with experience replay buffers, Monte Carlo policy evaluation, and strict safety guardrails that monitor reward signals for anomalies, NaNs, and extreme negative feedback jumps.
 
